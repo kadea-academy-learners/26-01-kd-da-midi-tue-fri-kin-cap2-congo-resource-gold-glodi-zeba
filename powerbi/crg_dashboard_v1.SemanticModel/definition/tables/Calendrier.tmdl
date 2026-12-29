@@ -1,0 +1,58 @@
+table Calendrier
+	lineageTag: baff6ba1-9c64-4106-901e-e33ffbdd8df0
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: ab8c74d8-3229-4db4-a155-c128d039658d
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Mois
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 33dc7ca8-e9e6-45f6-a666-8477eb21c1d7
+		summarizeBy: none
+		sourceColumn: Mois
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Annee
+		dataType: int64
+		formatString: 0
+		lineageTag: 9318ee59-4c10-4509-8067-17be5bd2aff5
+		summarizeBy: none
+		sourceColumn: Annee
+
+	hierarchy 'Hiérarchie Date'
+		lineageTag: 1f1a0389-59ca-4f4a-9792-8595d6a61252
+
+		level 'Année'
+			lineageTag: 20e82343-7fd9-4d45-909e-786348f3ac67
+			column: Annee
+
+		level Mois
+			lineageTag: e93a6e40-8bee-45a4-b3e6-a01c1064a2b5
+			column: Mois
+
+		level Jour
+			lineageTag: 581aaa90-371d-4365-b1e3-eae67739212b
+			column: Date
+
+	partition Calendrier = m
+		mode: import
+		source =
+				let
+				    Debut = #date(2024, 1, 1),
+				    Fin = #date(2024, 4, 30),
+				    Liste = List.Dates(Debut, Duration.Days(Fin - Debut) + 1, #duration(1, 0, 0, 0)),
+				    Table0 = Table.FromList(Liste, Splitter.SplitByNothing(), {"Date"}),
+				    Typee = Table.TransformColumnTypes(Table0, {{"Date", type date}}),
+				    Mois = Table.AddColumn(Typee, "Mois", each Date.StartOfMonth([Date]), type date),
+				    Annee = Table.AddColumn(Mois, "Annee", each Date.Year([Date]), Int64.Type)
+				in
+				    Annee

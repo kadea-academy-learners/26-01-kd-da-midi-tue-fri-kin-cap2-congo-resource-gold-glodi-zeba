@@ -1,0 +1,62 @@
+table Exportations
+	lineageTag: 6cf07feb-1159-464f-a7e2-baa2fb076027
+
+	measure 'Chiffre d''affaires (USD)' = SUMX(Exportations, Exportations[tonnage_vendu] * Exportations[prix_unitaire_usd])
+		formatString: #,0
+		lineageTag: bda7c228-2b58-4034-9c1d-fdcc8ade97c0
+
+	measure 'CA Top 3 (USD)' = IF(RANKX(ALLSELECTED(Sites[site]), [Chiffre d'affaires (USD)]) <= 3, [Chiffre d'affaires (USD)])
+		formatString: #,0
+		lineageTag: 2532c1c8-1bb4-4951-8a8f-382d4ee95c48
+
+	measure 'Tonnage vendu (t)' = SUM(Exportations[tonnage_vendu])
+		formatString: #,0
+		lineageTag: 8603d367-6ce1-4e52-8d6e-072a98dd8533
+
+	column id_export
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d28096a-84b0-4690-8103-96178b1e625c
+		summarizeBy: none
+		sourceColumn: id_export
+
+	column date_export
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: fbad100a-eb29-47a2-a913-23c160f5a126
+		summarizeBy: none
+		sourceColumn: date_export
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column id_site
+		dataType: int64
+		formatString: 0
+		lineageTag: fd412658-f5f9-4490-8d9f-7044c1b8e019
+		summarizeBy: none
+		sourceColumn: id_site
+
+	column tonnage_vendu
+		dataType: double
+		formatString: #,0
+		lineageTag: 32b0947a-8ebb-45e0-8ca6-999ba912d7d4
+		summarizeBy: sum
+		sourceColumn: tonnage_vendu
+
+	column prix_unitaire_usd
+		dataType: decimal
+		formatString: #,0
+		lineageTag: a4787d53-bc47-45f4-a30b-5b04422564a7
+		summarizeBy: none
+		sourceColumn: prix_unitaire_usd
+
+	partition Exportations = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierDonnees & "exportations.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Vides = Table.TransformColumns(Entetes, {}, each if _ = "" then null else _),
+				    Types = Table.TransformColumnTypes(Vides, {{"id_export", Int64.Type}, {"date_export", type date}, {"id_site", Int64.Type}, {"tonnage_vendu", type number}, {"prix_unitaire_usd", Currency.Type}}, "en-US")
+				in
+				    Types

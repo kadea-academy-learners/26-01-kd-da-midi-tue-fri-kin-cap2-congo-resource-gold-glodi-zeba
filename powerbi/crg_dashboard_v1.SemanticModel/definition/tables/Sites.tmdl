@@ -1,0 +1,62 @@
+table Sites
+	lineageTag: 7921c06f-8e80-4c1a-a279-1178839a51de
+
+	measure 'Latitude moyenne' = AVERAGE(Sites[latitude])
+		formatString: 0.00
+		lineageTag: ff8fc55e-b3f7-4dbc-8949-16d559d81849
+
+	measure 'Longitude moyenne' = AVERAGE(Sites[longitude])
+		formatString: 0.00
+		lineageTag: b0adb991-f5c6-463d-9c0d-e6998461b4a1
+
+	column id_site
+		dataType: int64
+		formatString: 0
+		lineageTag: c6151443-e987-4ef7-aaff-9df409bf8cf1
+		summarizeBy: none
+		sourceColumn: id_site
+
+	column site
+		dataType: string
+		lineageTag: a6c14b3b-de6c-454a-8a50-63d7aa3ff3d0
+		summarizeBy: none
+		sourceColumn: site
+
+	column province
+		dataType: string
+		lineageTag: d637863b-3ef6-43ac-937b-b3eaf4314159
+		summarizeBy: none
+		sourceColumn: province
+
+	column type_minerai
+		dataType: string
+		lineageTag: 80325d43-6abc-48e1-8a76-900c36711c64
+		summarizeBy: none
+		sourceColumn: type_minerai
+
+	column latitude
+		dataType: double
+		dataCategory: Latitude
+		formatString: 0.00
+		lineageTag: a46cd7ff-4a81-4922-b130-ae2904282843
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		dataCategory: Longitude
+		formatString: 0.00
+		lineageTag: fa2481e6-1202-464d-b294-b5b32212fa49
+		summarizeBy: none
+		sourceColumn: longitude
+
+	partition Sites = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierDonnees & "sites.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Vides = Table.TransformColumns(Entetes, {}, each if _ = "" then null else _),
+				    Types = Table.TransformColumnTypes(Vides, {{"id_site", Int64.Type}, {"site", type text}, {"province", type text}, {"type_minerai", type text}, {"latitude", type number}, {"longitude", type number}}, "en-US")
+				in
+				    Types

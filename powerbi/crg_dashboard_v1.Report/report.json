@@ -1,0 +1,147 @@
+{
+  "config": "{\"version\": \"5.70\", \"themeCollection\": {\"customTheme\": {\"name\": \"Kadea_theme.json\", \"version\": \"5.70\", \"type\": 1}, \"baseTheme\": {\"name\": \"CY26SU09\", \"version\": \"5.70\", \"type\": 2}}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"settings\": {\"useStylableVisualContainerHeader\": true, \"exportDataMode\": 1}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "SharedResources",
+        "type": 2,
+        "disabled": false,
+        "items": [
+          {
+            "type": 202,
+            "path": "BaseThemes/CY26SU09.json",
+            "name": "CY26SU09"
+          }
+        ]
+      }
+    },
+    {
+      "resourcePackage": {
+        "name": "RegisteredResources",
+        "type": 1,
+        "disabled": false,
+        "items": [
+          {
+            "type": 201,
+            "path": "Kadea_theme.json",
+            "name": "Kadea_theme.json"
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "Section0",
+      "displayName": "Pilotage CODIR",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 4,
+          "z": 0,
+          "width": 1248,
+          "height": 70,
+          "config": "{\"name\": \"c87ea885d2784c1b8dde\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 4, \"z\": 0, \"width\": 1248, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Congo Resource Gold : pilotage des mines\", \"textStyle\": {\"fontSize\": \"16pt\", \"fontWeight\": \"bold\", \"color\": \"#0b0b0b\"}}]}, {\"textRuns\": [{\"value\": \"Production du 01/01/2024 au 09/02/2024 (40 jours). Exportations du 15/01/2024 au 05/04/2024.\", \"textStyle\": {\"fontSize\": \"9pt\", \"fontWeight\": \"normal\", \"color\": \"#52514e\"}}]}]}}]}, \"vcObjects\": {}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 78,
+          "z": 1000,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"ade91ae745c44ccdac46\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 78, \"z\": 1000, \"width\": 240, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Production.Production brute (t)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"production\", \"Entity\": \"Production\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Production brute (t)\"}, \"Name\": \"Production.Production brute (t)\"}]}, \"columnProperties\": {}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0b0b0b'\"}}}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 264,
+          "y": 78,
+          "z": 2000,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"a8e9570c92134d2c8fd3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 264, \"y\": 78, \"z\": 2000, \"width\": 240, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Production.Contenu fin (t)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"production\", \"Entity\": \"Production\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Contenu fin (t)\"}, \"Name\": \"Production.Contenu fin (t)\"}]}, \"columnProperties\": {}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0b0b0b'\"}}}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 512,
+          "y": 78,
+          "z": 3000,
+          "width": 260,
+          "height": 92,
+          "config": "{\"name\": \"31122b0ddc9845c8b7c9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 512, \"y\": 78, \"z\": 3000, \"width\": 260, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Exportations.Chiffre d'affaires (USD)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"exportations\", \"Entity\": \"Exportations\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"exportations\"}}, \"Property\": \"Chiffre d'affaires (USD)\"}, \"Name\": \"Exportations.Chiffre d'affaires (USD)\"}]}, \"columnProperties\": {}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0b0b0b'\"}}}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 780,
+          "y": 78,
+          "z": 4000,
+          "width": 230,
+          "height": 92,
+          "config": "{\"name\": \"1fecb2017b464155bbf1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 780, \"y\": 78, \"z\": 4000, \"width\": 230, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Production.Jours d'arrêt\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"production\", \"Entity\": \"Production\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Jours d'arrêt\"}, \"Name\": \"Production.Jours d'arrêt\"}]}, \"columnProperties\": {}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0b0b0b'\"}}}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1018,
+          "y": 78,
+          "z": 5000,
+          "width": 246,
+          "height": 92,
+          "config": "{\"name\": \"ed4212fc06054408aa8f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1018, \"y\": 78, \"z\": 5000, \"width\": 246, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Sites.type_minerai\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"sites\", \"Entity\": \"Sites\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"sites\"}}, \"Property\": \"type_minerai\"}, \"Name\": \"Sites.type_minerai\"}]}, \"columnProperties\": {}, \"drillFilterOtherVisuals\": true, \"objects\": {\"header\": [{\"properties\": {\"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Type de minerai'\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"orientation\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}]}, \"vcObjects\": {}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 180,
+          "z": 6000,
+          "width": 440,
+          "height": 260,
+          "config": "{\"name\": \"87c8f95cd2724da783db\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 180, \"z\": 6000, \"width\": 440, \"height\": 260}}], \"singleVisual\": {\"visualType\": \"map\", \"projections\": {\"Category\": [{\"queryRef\": \"Sites.site\"}], \"Y\": [{\"queryRef\": \"Sites.Latitude moyenne\"}], \"X\": [{\"queryRef\": \"Sites.Longitude moyenne\"}], \"Size\": [{\"queryRef\": \"Production.Production brute (t)\"}], \"Series\": [{\"queryRef\": \"Sites.province\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"sites\", \"Entity\": \"Sites\", \"Type\": 0}, {\"Name\": \"production\", \"Entity\": \"Production\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"sites\"}}, \"Property\": \"site\"}, \"Name\": \"Sites.site\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"sites\"}}, \"Property\": \"Latitude moyenne\"}, \"Name\": \"Sites.Latitude moyenne\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"sites\"}}, \"Property\": \"Longitude moyenne\"}, \"Name\": \"Sites.Longitude moyenne\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Production brute (t)\"}, \"Name\": \"Production.Production brute (t)\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"sites\"}}, \"Property\": \"province\"}, \"Name\": \"Sites.province\"}]}, \"columnProperties\": {}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Mining Map : production brute par site et province'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 464,
+          "y": 180,
+          "z": 7000,
+          "width": 308,
+          "height": 260,
+          "config": "{\"name\": \"8251a8fdd8094ea3b2db\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 464, \"y\": 180, \"z\": 7000, \"width\": 308, \"height\": 260}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Sites.province\"}], \"Y\": [{\"queryRef\": \"Production.Production brute (t)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"sites\", \"Entity\": \"Sites\", \"Type\": 0}, {\"Name\": \"production\", \"Entity\": \"Production\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"sites\"}}, \"Property\": \"province\"}, \"Name\": \"Sites.province\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Production brute (t)\"}, \"Name\": \"Production.Production brute (t)\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Production brute (t)\"}}}]}, \"columnProperties\": {}, \"drillFilterOtherVisuals\": true, \"objects\": {\"valueAxis\": [{\"properties\": {\"showAxisTitle\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"categoryAxis\": [{\"properties\": {\"showAxisTitle\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Production brute par province (t)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 780,
+          "y": 180,
+          "z": 8000,
+          "width": 484,
+          "height": 260,
+          "config": "{\"name\": \"287321ac04104bf48851\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 780, \"y\": 180, \"z\": 8000, \"width\": 484, \"height\": 260}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Sites.site\"}], \"Y\": [{\"queryRef\": \"Exportations.CA Top 3 (USD)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"sites\", \"Entity\": \"Sites\", \"Type\": 0}, {\"Name\": \"exportations\", \"Entity\": \"Exportations\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"sites\"}}, \"Property\": \"site\"}, \"Name\": \"Sites.site\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"exportations\"}}, \"Property\": \"CA Top 3 (USD)\"}, \"Name\": \"Exportations.CA Top 3 (USD)\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"exportations\"}}, \"Property\": \"CA Top 3 (USD)\"}}}]}, \"columnProperties\": {}, \"drillFilterOtherVisuals\": true, \"objects\": {\"valueAxis\": [{\"properties\": {\"showAxisTitle\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"categoryAxis\": [{\"properties\": {\"showAxisTitle\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top 3 des sites par chiffre d''affaires (USD)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 450,
+          "z": 9000,
+          "width": 756,
+          "height": 262,
+          "config": "{\"name\": \"d381bd6e14114d51a01d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 450, \"z\": 9000, \"width\": 756, \"height\": 262}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Calendrier.Date\"}], \"Series\": [{\"queryRef\": \"Sites.site\"}], \"Y\": [{\"queryRef\": \"Production.Production brute (t)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"calendrier\", \"Entity\": \"Calendrier\", \"Type\": 0}, {\"Name\": \"sites\", \"Entity\": \"Sites\", \"Type\": 0}, {\"Name\": \"production\", \"Entity\": \"Production\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"calendrier\"}}, \"Property\": \"Date\"}, \"Name\": \"Calendrier.Date\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"sites\"}}, \"Property\": \"site\"}, \"Name\": \"Sites.site\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Production brute (t)\"}, \"Name\": \"Production.Production brute (t)\"}]}, \"columnProperties\": {}, \"drillFilterOtherVisuals\": true, \"objects\": {\"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"position\": {\"expr\": {\"Literal\": {\"Value\": \"'Top'\"}}}}}], \"valueAxis\": [{\"properties\": {\"showAxisTitle\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"categoryAxis\": [{\"properties\": {\"showAxisTitle\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Production Trend : tonnage brut extrait par jour'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 780,
+          "y": 450,
+          "z": 10000,
+          "width": 484,
+          "height": 262,
+          "config": "{\"name\": \"11d5a47d820e4e99ab9f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 780, \"y\": 450, \"z\": 10000, \"width\": 484, \"height\": 262}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Sites.site\"}, {\"queryRef\": \"Production.Teneur moyenne (%)\"}, {\"queryRef\": \"Production.Teneur jours actifs (%)\"}, {\"queryRef\": \"Production.Jours d'arrêt\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"sites\", \"Entity\": \"Sites\", \"Type\": 0}, {\"Name\": \"production\", \"Entity\": \"Production\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"sites\"}}, \"Property\": \"site\"}, \"Name\": \"Sites.site\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Teneur moyenne (%)\"}, \"Name\": \"Production.Teneur moyenne (%)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Teneur jours actifs (%)\"}, \"Name\": \"Production.Teneur jours actifs (%)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Jours d'arrêt\"}, \"Name\": \"Production.Jours d'arrêt\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"production\"}}, \"Property\": \"Teneur moyenne (%)\"}}}]}, \"columnProperties\": {\"Sites.site\": {\"displayName\": \"Site\"}, \"Production.Teneur moyenne (%)\": {\"displayName\": \"Teneur, tous les jours (%)\"}, \"Production.Teneur jours actifs (%)\": {\"displayName\": \"Teneur, jours actifs (%)\"}}, \"drillFilterOtherVisuals\": true, \"objects\": {\"total\": [{\"properties\": {\"totals\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Alerte teneur : seuil de rentabilité à 2,5 %'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ]
+}

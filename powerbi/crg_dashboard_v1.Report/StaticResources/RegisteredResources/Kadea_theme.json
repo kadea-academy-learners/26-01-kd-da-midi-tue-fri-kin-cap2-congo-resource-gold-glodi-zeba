@@ -1,0 +1,51 @@
+{
+  "name": "CRG",
+  "dataColors": [
+    "#b8860b",
+    "#1c5cab",
+    "#c2571a",
+    "#1baf7a",
+    "#4a3aa7",
+    "#52514e"
+  ],
+  "foreground": "#0b0b0b",
+  "foregroundNeutralSecondary": "#52514e",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F6F6F4",
+  "tableAccent": "#2a78d6",
+  "good": "#0ca30c",
+  "neutral": "#fab219",
+  "bad": "#d03b3b",
+  "maximum": "#0d366b",
+  "center": "#6da7ec",
+  "minimum": "#e6f0fc",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#0b0b0b"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 9,
+      "color": "#52514e"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E1E0D9"
+              }
+            },
+            "radius": 8
+          }
+        ]
+      }
+    }
+  }
+}

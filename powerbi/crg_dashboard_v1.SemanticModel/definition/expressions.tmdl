@@ -1,0 +1,4 @@
+expression DossierDonnees = "C:\Users\Glodi ZEBA\Documents\Kadea Data Analyst\Travaux a soumettre\cap2-congo-resource-gold\powerbi\donnees\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 938cd798-c203-4b94-811b-f07ad72e8ce5
+
+	annotation PBI_ResultType = Text

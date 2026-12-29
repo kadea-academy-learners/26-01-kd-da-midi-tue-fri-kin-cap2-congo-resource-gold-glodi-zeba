@@ -1,0 +1,19 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-FR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Calendrier", "Sites", "Engins", "Production", "Exportations"]
+
+ref table Calendrier
+ref table Sites
+ref table Engins
+ref table Production
+ref table Exportations
+
+ref cultureInfo fr-FR

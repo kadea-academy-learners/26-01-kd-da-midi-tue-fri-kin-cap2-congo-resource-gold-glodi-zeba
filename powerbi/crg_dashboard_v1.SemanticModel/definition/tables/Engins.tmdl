@@ -1,0 +1,33 @@
+table Engins
+	lineageTag: a618daaa-584c-403c-a59e-23b0efd76a87
+
+	column id_engin
+		dataType: int64
+		formatString: 0
+		lineageTag: 0997c247-620f-4ad7-a9bd-2674de745c8b
+		summarizeBy: none
+		sourceColumn: id_engin
+
+	column engin
+		dataType: string
+		lineageTag: c873c888-6090-4741-95cb-d4f44f736487
+		summarizeBy: none
+		sourceColumn: engin
+
+	column id_site
+		dataType: int64
+		formatString: 0
+		lineageTag: 2b0ddf56-f736-4a1a-a27b-881ecf77d100
+		summarizeBy: none
+		sourceColumn: id_site
+
+	partition Engins = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierDonnees & "engins.csv"), [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Vides = Table.TransformColumns(Entetes, {}, each if _ = "" then null else _),
+				    Types = Table.TransformColumnTypes(Vides, {{"id_engin", Int64.Type}, {"engin", type text}, {"id_site", Int64.Type}}, "en-US")
+				in
+				    Types

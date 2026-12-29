@@ -1,0 +1,19 @@
+relationship 5e1aa50b-04d8-41bb-8f1c-87295f038c7c
+	fromColumn: Production.date_prod
+	toColumn: Calendrier.Date
+
+relationship 6157feb1-d30c-40a7-a168-6d0617d38989
+	fromColumn: Exportations.date_export
+	toColumn: Calendrier.Date
+
+relationship 2fcef099-f38e-4b3f-8bab-bdb84994fe0c
+	fromColumn: Production.id_site
+	toColumn: Sites.id_site
+
+relationship a254ba37-3b71-41bf-b273-e388503fde61
+	fromColumn: Exportations.id_site
+	toColumn: Sites.id_site
+
+relationship 3c3f1bc5-0d70-4a26-a6ad-248a7123860d
+	fromColumn: Engins.id_site
+	toColumn: Sites.id_site

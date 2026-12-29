@@ -1,0 +1,70 @@
+table Production
+	lineageTag: fd052a05-96d9-443b-9fb4-8f4b8a500822
+
+	measure 'Production brute (t)' = SUM(Production[tonnage_brut])
+		formatString: #,0
+		lineageTag: bff7bd72-b56e-4966-aad0-7c8e382b4184
+
+	measure 'Contenu fin (t)' = SUMX(Production, Production[tonnage_brut] * Production[teneur] / 100)
+		formatString: #,0.0
+		lineageTag: 270457a2-5d3f-40c8-944a-89c2b2c628fa
+
+	measure 'Teneur moyenne (%)' = AVERAGE(Production[teneur])
+		formatString: 0.000
+		lineageTag: b0682ee4-baa0-4eaa-b8e8-fcdf99713348
+
+	measure 'Teneur jours actifs (%)' = CALCULATE(AVERAGE(Production[teneur]), Production[tonnage_brut] > 0)
+		formatString: 0.000
+		lineageTag: 1c178e04-acde-48ad-a1d7-411528d1dc12
+
+	measure 'Jours d''arrêt' = COUNTROWS(FILTER(Production, Production[tonnage_brut] = 0)) + 0
+		formatString: 0
+		lineageTag: d15ebb2f-b91c-4c35-b56b-7d1cbeb659f2
+
+	column id_prod
+		dataType: int64
+		formatString: 0
+		lineageTag: a54ecf07-c1f4-4119-86a8-3aaeda44f519
+		summarizeBy: none
+		sourceColumn: id_prod
+
+	column date_prod
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 982a840f-7a05-48ba-afd3-e1244fd4faef
+		summarizeBy: none
+		sourceColumn: date_prod
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column id_site
+		dataType: int64
+		formatString: 0
+		lineageTag: 6542d753-8710-4db0-a784-5d9fea438643
+		summarizeBy: none
+		sourceColumn: id_site
+
+	column tonnage_brut
+		dataType: double
+		formatString: #,0
+		lineageTag: b31a1cd4-acee-4381-a151-cbbce49622c4
+		summarizeBy: sum
+		sourceColumn: tonnage_brut
+
+	column teneur
+		dataType: double
+		formatString: 0.0
+		lineageTag: b15a14a3-b711-4903-9f60-337455811729
+		summarizeBy: none
+		sourceColumn: teneur
+
+	partition Production = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierDonnees & "production.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Vides = Table.TransformColumns(Entetes, {}, each if _ = "" then null else _),
+				    Types = Table.TransformColumnTypes(Vides, {{"id_prod", Int64.Type}, {"date_prod", type date}, {"id_site", Int64.Type}, {"tonnage_brut", type number}, {"teneur", type number}}, "en-US")
+				in
+				    Types
